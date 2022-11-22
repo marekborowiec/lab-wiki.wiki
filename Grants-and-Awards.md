@@ -24,5 +24,5 @@ Self-explanatory! Competitive, US citizens only.
 * [Harvard Travellers Club Grant](https://www.travellersfund.org/home) supports research involving travel and is **open to anyone**.
 * Smithsonian Tropical Research Institute offers [short-term fellowships](https://stri.si.edu/academic-programs) for field work in the tropics.
 * The Explorers Club has [grants for field work](https://www.explorers.org/grants/).
-* National Geographic [Explorers Grants program](https://www.nationalgeographic.org/society/grants-and-investments/) funds up to $20,000 (Level I) or up to $100,000 for research projects. Broad eligibility.
+* National Geographic [Explorers Grants program](https://www.nationalgeographic.org/society/grants-and-investments/) funds up to $20,000 (Level I) or up to $100,000 (Level II) for research projects. Broad eligibility.
 * This is more niche, but if your research involves montane organisms and/or focuses on climate change or land use, you may apply for small grants from the [American Alpine Club](https://americanalpineclub.org/research-grants) or [Mazamas mountaineering club](https://mazamas.org/researchgrants/). These are open to students, **postdocs, and researchers**.
