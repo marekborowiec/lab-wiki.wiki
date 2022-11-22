@@ -16,7 +16,7 @@ If you are working as a Research Assistant on a project, you can expect credit f
 
 ### What I expect of you
 
-I expect you to communicate well. This includes letting me know what is hindering your progress and actively seeking my feedback and advice. This includes decisions such as whether to apply for a particular resource or go to a workshop. You are in the driver seat of your project/dissertation and are ultimately responsible for your career but I'm here to help you. I cannot know that you need help, however, if you don't reach out.
+I expect you to communicate well. This includes letting me know what is hindering your progress and actively seeking my feedback and advice. This includes decisions such as whether to apply for a particular resource or go to a workshop. You are in the driver seat of your project/dissertation and are ultimately responsible for your career but I'm here to help you. I will be checking in on you, but if you don't communicate your needs I will not be able to help you.
 
 You are responsible for arranging funding and travel to professional development opportunities you are interested in. If you cannot find any funding source for a conference or workshop you would like to attend, let me know and I will try to help you look.
 
