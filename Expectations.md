@@ -6,13 +6,13 @@ I will work to find opportunities for your funding, training, and networking. I 
 
 You can expect me to have an open door. I will be present to answer your questions in person or via email, the latter in a promptly manner, generally within 36 hours on a weekday.
 
-I will be working late or showing up on weekends and holidays to pull in the slack if it is crucial to the lab and museum workings. 
+I will be working late or showing up on weekends and holidays to pick in the slack if it is crucial to the lab and [Museum](https://agsci.colostate.edu/agbio/gillette-museum/) workings. 
 
 I will foster the morale of the lab group and the museum team by being welcoming, bringing attitude of curiosity and gratitude, communicating well, and problem-solving. I will help you find the physical and mental space to do your work.
 
 I will protect from bullying and harassment by calling out bad behavior and do my best to navigate conflict within the lab and museum. When needed, I will direct you to well-being resources on campus.
 
-If you are working as a Research Assistant on a project, you can expect me giving you credit for it. See [Credit and Authorship FAQ page]().
+If you are working as a Research Assistant on a project, you can expect credit for it. See [Credit and Authorship FAQ page]().
 
 ### What I expect of you
 
