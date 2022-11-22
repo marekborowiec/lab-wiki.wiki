@@ -12,7 +12,7 @@ I will foster the morale of the lab group and the museum team by being welcoming
 
 I will protect from bullying and harassment by calling out bad behavior and do my best to navigate conflict within the lab and museum. When needed, I will direct you to well-being resources on campus.
 
-If you are working as a Research Assistant on a project, you can expect me giving you credit for it. See [credit and authorship FAQ page]().
+If you are working as a Research Assistant on a project, you can expect me giving you credit for it. See [Credit and Authorship FAQ page]().
 
 ### What I expect of you
 
