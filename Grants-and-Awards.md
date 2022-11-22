@@ -11,8 +11,9 @@ Self-explanatory! Competitive, US citizens only.
 * There are several awards available to students. Here's the [2022 document](https://github.com/marekborowiec/lab-wiki/blob/main/GradAwardsAgBio2022_1.docx) describing the opportunities. Most of them relate to IPM research but there are couple of general ones. Call for applications usually happens late in the Fall semester.
 
 ### Professional societies
+* Entomological Society of America offers [many grants and awards](https://www.entsoc.org/awards) to researchers at **various career stages, from students to faculty**. Find the Award Type button and filter by type. Some of the relevant ones are the [Comstock Graduate Student Award](https://www.entsoc.org/awards/student/comstock) and [Monsanto Student Travel Award](https://www.entsoc.org/awards/monsanto-student-travel-award).
+* In addition to ESA as a national organization, the SysEB Section offers [conference travel grants and prestigious Patch and Snodgrass awards](https://entocert.org/membership/sections/syseb/awards) recognizing exceptional Masters or PhD work. 
 * Society of Systematic Biologists offers a [number of grants and awards](https://www.systbio.org/overview1.html) to fund student travel and research or recognize achievements. Most of these are for grad students, **Mini-ARTS award is available for anyone**.
-* Entomological Society of America SysEB Section offers [conference travel grants and prestigious Patch and Snodgrass awards](https://entocert.org/membership/sections/syseb/awards) recognizing exceptional Masters or PhD work. 
 * International Union for the Study of Social Insects - North American Section has a [number of small awards](https://iussi.cyberbee.net/awards/) supporting research on social insects.
 * American Philosophical Society's [Lewis and Clark](https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research) Grant supports field work.
 
