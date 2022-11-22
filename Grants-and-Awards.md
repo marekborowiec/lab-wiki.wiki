@@ -12,7 +12,7 @@ Self-explanatory! Competitive, US citizens only.
 
 ### Professional societies
 * Society of Systematic Biologists offers a [number of grants and awards](https://www.systbio.org/overview1.html) to fund student travel and research or recognize achievements. Most of these are for grad students, **Mini-ARTS award is available for anyone**.
-* Entomological Society of America SysEB Section offers [conference travel grants and prestigious Patch and Snodgrass awards](https://entocert.org/membership/sections/syseb/awards) recognizing exceptional masters of PhD work. 
+* Entomological Society of America SysEB Section offers [conference travel grants and prestigious Patch and Snodgrass awards](https://entocert.org/membership/sections/syseb/awards) recognizing exceptional Masters or PhD work. 
 * International Union for the Study of Social Insects - North American Section has a [number of small awards](https://iussi.cyberbee.net/awards/) supporting research on social insects.
 * American Philosophical Society's [Lewis and Clark](https://www.amphilsoc.org/grants/lewis-and-clark-fund-exploration-and-field-research) Grant supports field work.
 
@@ -23,3 +23,5 @@ Self-explanatory! Competitive, US citizens only.
 * [Harvard Travellers Club Grant](https://www.travellersfund.org/home) supports research involving travel and is **open to anyone**.
 * Smithsonian Tropical Research Institute offers [short-term fellowships](https://stri.si.edu/academic-programs) for field work in the tropics.
 * The Explorers Club has [grants for field work](https://www.explorers.org/grants/).
+* National Geographic [Explorers Grants program](https://www.nationalgeographic.org/society/grants-and-investments/) funds up to $20,000 (Level I) or up to $100,000 for research projects. Broad eligibility.
+* This is more niche, but if your research involves montane organisms and/or focuses on climate change or land use, you may apply for small grants from the [American Alpine Club](https://americanalpineclub.org/research-grants) or [Mazamas mountaineering club](https://mazamas.org/researchgrants/). These are open to students, **postdocs, and researchers**.
