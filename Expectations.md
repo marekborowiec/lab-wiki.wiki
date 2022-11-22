@@ -1,0 +1,27 @@
+### What trainees can expect of me
+
+I will be available to guide you through your degree or postdoc and for advice and honest feedback on your professional choices and outputs, such as papers, proposals, and presentations. I will discuss job market options with you and help strategize for the opportunities that suit you best. I will hear you out about your ideas, progress, as well as obstacles.
+
+I will work to find opportunities for your funding, training, and networking. I will nominate you and write recommendation letters for awards and jobs you are eligible for. See [Funding]() and [Awards]() pages. I will let you know if I cannot in clear conscience write you a strong letter.
+
+You can expect me to have an open door. I will be present to answer your questions in person or via email, the latter in a promptly manner, generally within 36 hours on a weekday.
+
+I will be working late or showing up on weekends and holidays to pull in the slack if it is crucial to the lab and museum workings. 
+
+I will foster the morale of the lab group and the museum team by being welcoming, bringing attitude of curiosity and gratitude, communicating well, and problem-solving. I will help you find the physical and mental space to do your work.
+
+I will protect from bullying and harassment by calling out bad behavior and do my best to navigate conflict within the lab and museum. When needed, I will direct you to well-being resources on campus.
+
+If you are working as a Research Assistant on a project, you can expect me giving you credit for it. See [credit and authorship FAQ page]().
+
+### What I expect of you
+
+I expect you to communicate well. This includes letting me know what is hindering your progress and actively seeking my feedback and advice. This includes decisions such as whether to apply for a particular resource or go to a workshop. You are in the driver seat of your project/dissertation and are ultimately responsible for your career but I'm here to help you. I cannot know that you need help, however, if you don't reach out.
+
+You are responsible for arranging funding and travel to professional development opportunities you are interested in. If you cannot find any funding source for a conference or workshop you would like to attend, let me know and I will try to help you look.
+
+I expect you to be present. This includes attending lab meetings and communicating progress as well as issues. You should be in your office or the lab for at least a few hours each weekday, especially when being supported as Research Assistant. The lab and the museum are team efforts that can only work if everyone shows up. I do not generally expect work on weekends, but I will occasionally ask you to participate in evening or weekend/holiday outreach events involving the collection.
+
+I expect you to bring good manners and positive attitude to the lab group and the museum. I have zero tolerance for bullying or harassment of any kind. You need to be courteous to everyone else on the team. Respect people's identities, time, and work.
+
+If I trained you, paid for, and gave you feedback on your work, I generally expect authorship credit on publications and presentations. I am generally open to side-projects and independent work by trainees but you need to communicate about these in an explicit manner so we can establish clear expectations of time and credit. See [Credit and Authorship FAQ page]() and do not hesitate to talk to me.
