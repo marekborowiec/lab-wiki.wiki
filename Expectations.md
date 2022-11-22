@@ -1,6 +1,6 @@
 ### What trainees can expect of me
 
-I will be available to guide you through your degree or postdoc and for advice and honest feedback on your professional choices and outputs, such as papers, proposals, and presentations. I will discuss job market options with you and help strategize for the opportunities that suit you best. I will hear you out about your ideas, progress, as well as obstacles.
+I will be available to guide you through your degree, postdoc, or research assistantship for advice and honest feedback on your professional choices and outputs, such as papers, proposals, and presentations. I will discuss job market options with you and help strategize for the opportunities that suit you best. I will hear you out about your ideas, progress, as well as obstacles.
 
 I will work to find opportunities for your funding, training, and networking. I will nominate you and write recommendation letters for awards and jobs you are eligible for. See [Funding]() and [Grants and Awards]() pages. I will let you know if I cannot in clear conscience write you a strong letter.
 
