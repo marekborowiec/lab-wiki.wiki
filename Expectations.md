@@ -14,7 +14,7 @@ I will foster the morale of the lab group and the museum team by being welcoming
 
 I will protect from bullying and harassment by calling out bad behavior and do my best to navigate conflict within the lab and museum. When needed, I will direct you to well-being resources on campus.
 
-If you are working as a Research Assistant on a project, you can expect credit for it. See [Credit and Authorship page]().
+If you are working as a Research Assistant on a project, you can expect credit for it. See [Credit and Authorship page](https://github.com/marekborowiec/lab-wiki/wiki/Credit-and-Authorship).
 
 ### What I expect of you
 
@@ -26,4 +26,4 @@ I expect you to be present. This includes attending lab meetings and communicati
 
 I expect you to bring good manners and positive attitude to the lab group and the museum. I have zero tolerance for bullying or harassment of any kind. You need to be courteous to everyone else on the team. Respect people's identities, time, and work.
 
-If I trained you, paid for, and gave you feedback on your work, I generally expect authorship credit on publications and presentations. I am generally open to side-projects and independent work by trainees but you need to communicate about these in an explicit manner so we can establish clear expectations of time and credit. See [Credit and Authorship]() and do not hesitate to talk to me.
+If I trained you, paid for, and gave you feedback on your work, I generally expect authorship credit on publications and presentations. I am generally open to side-projects and independent work by trainees but you need to communicate about these in an explicit manner so we can establish clear expectations of time and credit. See [Credit and Authorship](https://github.com/marekborowiec/lab-wiki/wiki/Credit-and-Authorship) and do not hesitate to talk to me.
