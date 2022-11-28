@@ -1,4 +1,4 @@
-I believe that in order to work together it is crucial to have clear expectations. I compiled this list as a start and would like it to be a live document, developed in the spirit of a [community agreement](https://teaching.washington.edu/topics/inclusive-teaching/inclusive-teaching-strategies/creating-inclusive-classrooms/developing-community-agreements/). Please let me know if you would like to see anything else included here. 
+I believe that working together well means having clear expectations. I compiled this list as a start and would like it to be a live document, developed in the spirit of a [community agreement](https://teaching.washington.edu/topics/inclusive-teaching/inclusive-teaching-strategies/creating-inclusive-classrooms/developing-community-agreements/). Please let me know if you would like to see anything else included here. 
 
 ### What trainees can expect of me
 
@@ -22,7 +22,7 @@ I expect you to communicate well. This includes letting me know what is hinderin
 
 You are responsible for arranging funding and travel to professional development opportunities you are interested in. If you cannot find any funding source for a conference or workshop you would like to attend, let me know and I will try to help you look.
 
-I expect you to be present. This includes attending lab meetings and communicating progress as well as issues. You should be in your office or the lab for at least a few hours each weekday, especially when being supported as Research Assistant. The lab and the museum are team efforts that can only work if everyone shows up. I do not generally expect work on weekends, but I will occasionally ask you to participate in evening or weekend/holiday outreach events involving the collection.
+I expect you to be present. This includes attending lab meetings and communicating progress as well as issues. You should be in your office or the lab for at least a few hours each weekday, especially when being supported as Research Assistant. The lab and the museum are team efforts that can only work if everyone shows up. I do not generally expect work on weekends, but I will occasionally ask you to participate in evening, weekend, or holiday outreach events involving the collection.
 
 I expect you to bring good manners and positive attitude to the lab group and the museum. I have zero tolerance for bullying or harassment of any kind. You need to be courteous to everyone else on the team. Respect people's identities, time, and work.
 
