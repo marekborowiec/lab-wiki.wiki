@@ -3,7 +3,7 @@ Authorship on papers and reports is an explicit way of assigning credit for scho
 
 **Example 1.** You are an RA and I paid you for a semester to generate sequence data in the lab. I believe you deserve authorship on the first paper that uses this data. This is because molecular laboratory work is intellectually engaging and often requires significant problem-solving skills.
 
-**Example 2.** One week I asked you if you could help organize a freezer overflowing with samples from multiple projects in the lab. This took hours of tedious work. I do not believe this entitles you to authorship on all those projects because the activity did not involve much intellectual input.
+**Example 2.** One week I asked you to organize a freezer overflowing with samples from multiple projects in the lab. This took hours of tedious work. I do not believe this entitles you to authorship on all those projects because the activity did not involve much intellectual input.
 
 **Example 3.** I have trained you in how to do molecular work for your project, provided feedback on your small travel grant, and paid for sequencing of your samples. I expect you to also solicit feedback from me on your presentations and manuscripts resulting from your work and that you will include me as an author.
 
