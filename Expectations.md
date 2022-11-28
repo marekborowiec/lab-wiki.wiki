@@ -1,3 +1,5 @@
+I believe that in order to work together it is crucial to have clear expectations. I compiled this list as a start and would like it to be a live document, developed in the spirit of a [community agreement](https://teaching.washington.edu/topics/inclusive-teaching/inclusive-teaching-strategies/creating-inclusive-classrooms/developing-community-agreements/). Please let me know if you would like to see anything else included here. 
+
 ### What trainees can expect of me
 
 I will be available to guide you through your degree, postdoc, or research assistantship for advice and honest feedback on your professional choices and outputs, such as papers, proposals, and presentations. I will discuss job market options with you and help strategize for the opportunities that suit you best. I will hear you out about your ideas, progress, as well as obstacles.
