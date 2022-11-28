@@ -4,7 +4,7 @@ Most of the opportunities below are relevant for graduate students. I have bolde
 * [NSF Graduate Research Fellowship Program](https://www.nsfgrfp.org/). Covers tuition and carries a generous stipend for 3 years. Available to US citizen graduate students in first or second year of study, without a Masters. Very competitive.
 * [NSF Postdoctoral Research Fellowship in Biology](https://beta.nsf.gov/funding/opportunities/postdoctoral-research-fellowships-biology-prfb). 
 Self-explanatory! Competitive, US citizens only.
-* USDA National Institute of Food and Agriculture has [predoctoral and **postdoctoral** fellowships](https://www.nifa.usda.gov/grants/funding-opportunities/agriculture-food-research-initiative-education-workforce-development). Applied component is welcome, but it can be tangential and eligibility criteria are more inclusive than NSF.
+* USDA National Institute of Food and Agriculture has [predoctoral and **postdoctoral** fellowships](https://www.nifa.usda.gov/grants/funding-opportunities/agriculture-food-research-initiative-education-workforce-development). Applied component is important, but eligibility criteria are in some way more inclusive than NSF.
 * You can always talk to me about help developing an NSF or USDA grant that would fund your research in the lab! It's a lot of work but also lots of funding. See [Writing Grants and Papers]().
 
 
