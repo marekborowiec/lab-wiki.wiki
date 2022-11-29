@@ -5,7 +5,7 @@ Writing well is difficult and rarely comes naturally. Fortunately, as with many 
 * [How to write your first research article](https://www.hifazet.com/2022/10/how-to-write-research-article-get-it.html). This thread compiles various resources, largely peer-reviewed articles, for different parts of the writing and publishing process.
 * [Simple rules for concise scientific writing](https://doi.org/10.1002/lol2.10165). “I am writing a longer letter than usual because there is not enough time to write a short one.”
 * Books: The Elements of Style by Strunk & White. An oldie but goodie. Folks swear by it. Steven Pinker's recent attempt to build upon it is titled The Sense of Style.
-* Bonus: if you are doing any kind of revisionary systematics (not just on ants and not just "large-scale"), do yourself a favor and read this essay by Barry Bolton at least once every semester: [How to conduct large-scale taxonomic revisions in Formicidae](https://antwiki.org/wiki/images/6/6e/Bolton,_B._2007a.pdf).
+* Bonus: if you are doing any kind of revisionary systematics (not just on ants and not just "large-scale"), do yourself a favor and read this essay by Barry Bolton once every semester: [How to conduct large-scale taxonomic revisions in Formicidae](https://antwiki.org/wiki/images/6/6e/Bolton,_B._2007a.pdf).
 
 ### How to write a (successful) proposal?
 Proposals differ in purpose from papers. Proposals need to convince the reader your work is important and that you deserve the funding/support/resources to conduct it. Papers communicate the knowledge you generated.
