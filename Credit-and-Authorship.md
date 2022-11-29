@@ -1,5 +1,5 @@
 ### The touchy subject of authorship
-Authorship on papers and reports is an explicit way of assigning credit for scholarly work. As a general and rather vague rule, most authorship guidelines suggest authorship be given to those who made substantial direct intellectual contributions. Huh? I think it makes sense to interpret this generously and elaborate with examples:
+Authorship on papers, presentations, and reports is an explicit way of assigning credit for scholarly work. As a general and rather vague rule, most authorship guidelines suggest authorship be given to those who made substantial direct intellectual contributions. Huh? I think it makes sense to interpret this generously and elaborate with examples:
 
 **Example 1.** You are an RA and I paid you for a semester to generate sequence data in the lab. I believe you deserve authorship on the first paper that uses this data. This is because molecular laboratory work is intellectually engaging and often requires significant problem-solving skills.
 
