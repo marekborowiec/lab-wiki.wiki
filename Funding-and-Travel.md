@@ -9,6 +9,8 @@ Pay for RA/TA may vary slightly and may change each year. As of this writing (No
 
 Support during the summer is generally RA and funds may not always be available. Ask me in advance and I will see what we can do.
 
+Students are responsible for paying their fees, which cannot be covered and used to be quite expensive. Fortunately, CSU will begin covering 50% of grad student fees starting in Spring 2023 with the target of covering 100% by AY 2025-2026.
+
 If you are a postdoc, you are most likely paid from a grant or some other funding source I procured (maybe you helped me get it for you!). You may also be on a fellowship... You should know this. You get a salary and benefits through CSU. If something doesn't work, let me know and reach out to the [college HR team](https://agsci.colostate.edu/about/deans-office/ag-business-center/).
 
 ### I want to go to this conference/workshop/field work. How do I do it?
