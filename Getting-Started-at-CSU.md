@@ -1,3 +1,5 @@
+The College of Agricultural Sciences at CSU has pulled together tons of [graduate student resources on their website](https://old.agsci.colostate.edu/agbio/graduate/current-student-resources/). Some of these are relevant to research staff and postdocs, too.
+
 ### Where do I get help?
 
 If you are a new student, you most likely already worked with Giovanni Tolentino. He is the graduate coordinator and will help you navigate admissions and various matters related to grad school. He will also help with travel.
