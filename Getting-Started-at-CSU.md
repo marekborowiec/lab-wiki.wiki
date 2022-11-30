@@ -1,6 +1,6 @@
 The College of Agricultural Sciences at CSU has pulled together tons of [graduate student resources on their website](https://old.agsci.colostate.edu/agbio/graduate/current-student-resources/), including the [first year grad student survival guide](https://webdoc.agsci.colostate.edu/agbio/Graduate_Student_resources/Grad_Student_Survival_Guide.pdf) with crucial things to do and contacts. The Institute for Teaching and Learning has a [handy to-do list for new students and other useful resources](https://tilt.colostate.edu/grad-students/) (see also [Professional Development](https://github.com/marekborowiec/lab-wiki/wiki/Professional-Development/)). Some of these resources are relevant to research staff and postdocs, too. CSU has a host of [programs for mental health and general well-being](https://health.colostate.edu/mhwb-resources/). Do check them out.
 
-### Where do I get help?
+### I don't see what I need in the resources above, where do I get help?
 
 If you are a new student, you most likely already worked with Giovanni Tolentino. He is the graduate coordinator and will help you navigate admissions and various matters related to grad school. He will also help with travel.
 
