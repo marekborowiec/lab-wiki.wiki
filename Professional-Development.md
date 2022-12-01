@@ -1,6 +1,6 @@
 There are many professional opportunities for systematists and other comparative biologists out there. Some of them are summarized below.
 
-### Share your research and learn at conference
+### Share your research and learn at a conference
 * [Entomological Society of America](https://www.entsoc.org/events/annual-meeting). Good for everything and anything related to Entomology. Held annually in November. There are also regional section meetings.
 * [Evolution Meetings](https://www.evolutionmeetings.org/past--future-meetings.html). Good for phylogenetics and evolutionary science. High-quality research presented. Annually, in June or July.
 * [Standalone meetings of the Society of Systematic Biologists](https://www.systbio.org/meetings.html). Irregular. Hard-core phylogenetics and computational biology. Usually includes a workshop.
