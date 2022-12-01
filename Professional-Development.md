@@ -11,4 +11,4 @@ There are many professional opportunities for systematists and other comparative
 * [Molecular Evolution Workshop](https://molevolworkshop.github.io/about/). Intensive crash course in phylogenetic and population genetic inference.
 
 ### Improve your teaching
-* CSU's [The Institute for Learning and Teaching (TILT)](https://tilt.colostate.edu/) has all you'll ever need. TILT offers many great bite-sized on-line classes on teaching practices, workshops, certificates, and other resources. The flagship offering for students is the [Graduate Teaching Certificate](https://tilt.colostate.edu/grad-students/graduate-teaching-coc/).
+* CSU's [The Institute for Learning and Teaching (TILT)](https://tilt.colostate.edu/) has all you'll ever need. TILT offers bite-sized on-line classes on teaching practices, workshops, certificates, and other resources. The flagship offering for students is the [Graduate Teaching Certificate](https://tilt.colostate.edu/grad-students/graduate-teaching-coc/).
