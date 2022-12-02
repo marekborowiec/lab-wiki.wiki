@@ -1,5 +1,11 @@
 There are many professional opportunities for systematists and other comparative biologists out there. Some of them are summarized below.
 
+### Keep up using listservs
+* [Evoldir](https://evol.mcmaster.ca/evoldir.html) is a listserv for the broadly defined fields of ecology and evolution. Individuals and organizations post job opportunities (most often postdoc and faculty positions, but also grad school opportunities) and announce professional opportunities like workshops there.
+* [Entomological Collections Network](https://ecnweb.net/). This is a listserv devoted to sharing information relevant to people working in museum collections.
+* [ECOLOG](https://www.esa.org/membership/ecolog/). This one is maintained by the Ecological Society of America. I haven't been subscribed to it personally but have heard good things.
+* [ecoevojobs 2022-23](https://docs.google.com/spreadsheets/d/1cqTuSeLtH-Zw7X9ZtnhQxzw3r19Rya9nzdqRW9apTmY/edit#gid=168586174). Spreadsheet with job postings and various relevant and not-so-relevant info. View the 'Venting' tab at your own risk.
+
 ### Share your research and learn at a conference
 * [Entomological Society of America](https://www.entsoc.org/events/annual-meeting). Good for everything and anything related to Entomology. Held annually in November. There are also regional section meetings.
 * [Evolution Meetings](https://www.evolutionmeetings.org/past--future-meetings.html). Good for phylogenetics and evolutionary science. High-quality research presented. Annually, in June or July.
