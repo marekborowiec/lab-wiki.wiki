@@ -6,7 +6,7 @@ There are many professional opportunities for systematists and other comparative
 * [ECOLOG](https://www.esa.org/membership/ecolog/). This one is maintained by the Ecological Society of America. I haven't been subscribed to it personally but have heard good things.
 * [ecoevojobs 2022-23](https://docs.google.com/spreadsheets/d/1cqTuSeLtH-Zw7X9ZtnhQxzw3r19Rya9nzdqRW9apTmY/edit#gid=168586174). Spreadsheet with job postings and various relevant and not-so-relevant info. View the 'Venting' tab at your own risk.
 
-### Share your research and learn at a conference
+### Share your research and learn at conferences
 * [Entomological Society of America](https://www.entsoc.org/events/annual-meeting). Good for everything and anything related to Entomology. Held annually in November. There are also regional section meetings.
 * [Evolution Meetings](https://www.evolutionmeetings.org/past--future-meetings.html). Good for phylogenetics and evolutionary science. High-quality research presented. Annually, in June or July.
 * [Standalone meetings of the Society of Systematic Biologists](https://www.systbio.org/meetings.html). Irregular. Hard-core phylogenetics and computational biology. Usually includes a workshop.
