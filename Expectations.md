@@ -29,3 +29,6 @@ I expect you to be present. This includes attending lab meetings and communicati
 I expect you to bring good manners and positive attitude to the lab group and the museum. I have zero tolerance for bullying or harassment of any kind. You need to be courteous to everyone else on the team. Respect people's identities, time, and work.
 
 If I trained you, paid for, and gave you feedback on your work, I generally expect authorship credit on publications and presentations. I am generally open to side-projects and independent work by trainees but you need to communicate about these in an explicit manner so we can establish clear expectations of time and credit. See [Credit and Authorship](https://github.com/marekborowiec/lab-wiki/wiki/Credit-and-Authorship) and do not hesitate to talk to me.
+
+### Conflict resolution
+The above are meant to help avoid conflict in the lab/museum. Should some tension or disagreement arise, CSU can offer support. [Resources for conflict resolution](https://resolutioncenter.colostate.edu/conflict-resolution-services-2/).
