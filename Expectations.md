@@ -1,6 +1,6 @@
 I believe that working together well means having clear expectations. I compiled this list as a start and would like it to be a live document, developed in the spirit of a [community agreement](https://teaching.washington.edu/topics/inclusive-teaching/inclusive-teaching-strategies/creating-inclusive-classrooms/developing-community-agreements/). Please let me know if you would like to see anything else included here.
 
-You should check out this [mentee self-assessment form](https://github.com/marekborowiec/lab-wiki/blob/main/Self-assessment.pdf) that establishes basics of successful mentor-mentee relationship. It was developed at the University of Michigan.
+In addition to the expectations below, you may wish to check out this [mentee self-assessment form](https://github.com/marekborowiec/lab-wiki/blob/main/Self-assessment.pdf) that establishes basics of successful mentor-mentee relationship. It was developed at the University of Michigan.
 
 ### What trainees can expect of me
 
