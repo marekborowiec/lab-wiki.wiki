@@ -2,11 +2,9 @@ Check out the [virtual graduate student orientation](https://graduateschool.colo
 
 ### I don't see what I need in the resources above, where do I get help?
 
-If you are a new student, you most likely already worked with Giovanni Tolentino. He is the graduate coordinator and will help you navigate admissions and various matters related to grad school. He will also help with travel.
+If you are a new student, you most likely already worked with Sarah Ehrlich. She is the graduate coordinator and will help you navigate admissions and various matters related to grad school. She will also help with travel. She also works with faculty and staff. She is responsible for crucial administrative things like room scheduling, building access, and appointments with Amy Charkowski (current Department Head). Sarah will help direct you to the appropriate human resources folks if anything is amiss with your payroll etc. She is also the chair of student awards committee.
 
-Sarah Ehrlich is another person you need to know. She works more with faculty and staff is responsible for crucial administrative things like room scheduling, building access, and appointments with Amy Charkowski. Sarah will help direct you to the appropriate human resources folks if anything is amiss with your payroll etc. She is also the chair of student awards committee.
-
-Paula White is the person of contact for official purchases and spending.
+Paula White is the person of contact for official purchases and spending. Jennifer Garwood is another person who is good to contact for purchasing, should Paula not be available, and vice versa.
 
 The departmental administrative staff page with contacts and responsibilities is [here](https://agsci.colostate.edu/old-agbio/people-button/administrative-staff/).
 
