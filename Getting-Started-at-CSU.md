@@ -19,3 +19,9 @@ The departmental administrative staff page with contacts and responsibilities is
 Other folks you may interface with include Carl Davis and Shelly Lynch in the college Human Resources and Cliff Schulenberg who facilitates grant writing and submission. You can find their contacts [here](https://agsci.colostate.edu/about/deans-office/ag-business-center/).
 
 Administrative staff are real heroes that make this place work. Hopefully this is not necessary to stress, but you need to be polite and respectful when interacting with them.
+
+### Coursework
+Course catalog: https://catalog.colostate.edu/general-catalog/
+Class schedule: https://bannerxe.is.colostate.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search&mepCode=CSU
+
+### How to get involved
