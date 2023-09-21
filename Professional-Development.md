@@ -18,4 +18,4 @@ There are many professional opportunities for systematists and other comparative
 * CSU Graduate School offers numerous [opportunities for professional development](https://graduateschool.colostate.edu/professional-development/) for students, staff, and faculty.
 
 ### Improve your teaching
-* CSU's [The Institute for Learning and Teaching (TILT)](https://tilt.colostate.edu/) has all you'll ever need. TILT offers bite-sized on-line classes on teaching practices, workshops, certificates, and other resources. The flagship offering for students is the [Graduate Teaching Certificate](https://tilt.colostate.edu/grad-students/graduate-teaching-coc/).
+* CSU's [The Institute for Learning and Teaching (TILT)](https://tilt.colostate.edu/) has all you'll ever need. TILT offers bite-sized on-line classes on teaching practices, workshops, [certificates](https://tilt.colostate.edu/grad-students/graduate-teaching-coc/), and other resources. The flagship offering for students is the [Graduate Teaching Certificate](https://tilt.colostate.edu/grad-students/graduate-teaching-coc/).
