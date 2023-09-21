@@ -19,3 +19,6 @@ There are many professional opportunities for systematists and other comparative
 
 ### Improve your teaching
 * CSU's [The Institute for Learning and Teaching (TILT)](https://tilt.colostate.edu/) has all you'll ever need. TILT offers bite-sized on-line classes on teaching practices, workshops, certificates, and other resources. The flagship offering for students is the [Graduate Teaching Certificate](https://tilt.colostate.edu/grad-students/graduate-teaching-coc/).
+
+### Individual Development Plan
+* For some, it might be useful to establish an [IDP](https://graduateschool.colostate.edu/professional-development/idp/). This five step plan is a general guideline on what you want to get out of your time here. It isn't required, but something that might be helpful.
