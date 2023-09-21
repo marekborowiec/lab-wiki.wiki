@@ -2,7 +2,7 @@ Check out the [virtual graduate student orientation](https://graduateschool.colo
 
 ### First Steps at CSU
 
-The Agricultural Biology Department maintains a separate [website](https://connect.agsci.colostate.edu/agbio/?_gl=1%2A1oq16le%2A_ga%2ANTgxOTUyMTUxLjE2OTI3MjE3ODc.%2A_ga_1EKS73DTME%2AMTY5NTMyNzE0MS41LjEuMTY5NTMyNzI0MS4wLjAuMA..%2A_ga_771GHXW0JX%2AMTY5NTMyNzE0MS40LjEuMTY5NTMyNzI0MS4wLjAuMA..&_ga=2.160569725.1911986493.1695223700-581952151.1692721787)(will need a CSU netID to access) of important information that will be useful when starting out.
+The Agricultural Biology Department maintains a separate [website](https://connect.agsci.colostate.edu/agbio/?_gl=1%2A1oq16le%2A_ga%2ANTgxOTUyMTUxLjE2OTI3MjE3ODc.%2A_ga_1EKS73DTME%2AMTY5NTMyNzE0MS41LjEuMTY5NTMyNzI0MS4wLjAuMA..%2A_ga_771GHXW0JX%2AMTY5NTMyNzE0MS40LjEuMTY5NTMyNzI0MS4wLjAuMA..&_ga=2.160569725.1911986493.1695223700-581952151.1692721787) (will need a CSU netID to access) of important information that will be useful when starting out. This site is maintained by Sarah Ehrlich and she updates it regularly. This site has many useful link, such as the department code, official letterhead, lab safety, and the departments strategic plan. There is also a timeline for each graduate degree plan, [MS Plan A](https://connect.agsci.colostate.edu/agbio/graduate-students/m-s-degree-plan-a/), [MS Plan B](https://connect.agsci.colostate.edu/agbio/graduate-students/m-s-degree-plan-b/), and [PhD](https://connect.agsci.colostate.edu/agbio/graduate-students/ph-d-degree/).
 
 ### I don't see what I need in the resources above, where do I get help?
 
