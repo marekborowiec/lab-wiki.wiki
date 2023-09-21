@@ -1,7 +1,8 @@
 Check out the [virtual graduate student orientation](https://graduateschool.colostate.edu/orientation/) first. The College of Agricultural Sciences at CSU has pulled together tons of [graduate student resources on their website](https://old.agsci.colostate.edu/agbio/graduate/current-student-resources/), including the [first year grad student survival guide](https://webdoc.agsci.colostate.edu/agbio/Graduate_Student_resources/Grad_Student_Survival_Guide.pdf) with crucial things to do and contacts a and [graduate student handbook](https://connect.agsci.colostate.edu/agbio/graduate-students/). The Institute for Teaching and Learning has a [handy to-do list for new students and other useful resources](https://tilt.colostate.edu/grad-students/) (see also [Professional Development](https://github.com/marekborowiec/lab-wiki/wiki/Professional-Development/)). If you are coming from outside of the United States, you will need to work with [International Student and Scholar Services](https://international.colostate.edu/isss/). These folks will help you with your visa and travel questions. Many of the above resources are relevant to research staff and postdocs, too. CSU has a host of [programs for mental health and general well-being](https://health.colostate.edu/mhwb-resources/). Do check them out.
 
-## First Steps at CSU
+### First Steps at CSU
 
+The Agricultural Biology Department maintains a separate [website](https://connect.agsci.colostate.edu/agbio/?_gl=1%2A1oq16le%2A_ga%2ANTgxOTUyMTUxLjE2OTI3MjE3ODc.%2A_ga_1EKS73DTME%2AMTY5NTMyNzE0MS41LjEuMTY5NTMyNzI0MS4wLjAuMA..%2A_ga_771GHXW0JX%2AMTY5NTMyNzE0MS40LjEuMTY5NTMyNzI0MS4wLjAuMA..&_ga=2.160569725.1911986493.1695223700-581952151.1692721787)(will need a CSU netID to access) of important information that will be useful when starting out.
 
 ### I don't see what I need in the resources above, where do I get help?
 
