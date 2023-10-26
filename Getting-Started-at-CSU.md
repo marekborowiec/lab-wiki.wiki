@@ -27,6 +27,7 @@ Some classes you may consider taking your first semester:
 * STAR 511 (4 credits): Design and Data Analysis for Researchers I (talk with me before signing up in this class)
 * BSPM 792 (1 credit): Seminar
 * BSPM 798 (var. 1-18 credits): Research Credits (The University requires a certain number of research credit hours be complete for your degree. These credits are variable, and easy to change when signing up, search through the registrar's office. These research credits are useful to use when filling up units to be considered a full-time student, 9 credit hours.)
+
 See also the below for the catalog and how to build a class schedule.
 * Course catalog: https://catalog.colostate.edu/general-catalog/
 * Class schedule: https://bannerxe.is.colostate.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search&mepCode=CSU
