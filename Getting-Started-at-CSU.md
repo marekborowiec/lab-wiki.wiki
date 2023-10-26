@@ -24,9 +24,9 @@ Administrative staff are real heroes that make this place work. Hopefully this i
 The courses you will potentially be taking during your graduate career can be tailored to what sort of experiences and expertise you want to develop while you are here. Thus, this can be an ongoing conversation. Some classes in the catalogs linked below say they are offered in Spring/Fall, but as professors take sabbatical, this is likely to change. In the course of five year, two for master's, there shouldn't be much of an issue getting what courses you need to take out of the way.
 Some classes you may consider taking your first semester:
 * BSPM 500 (2 credits): Foundations of Bioagricultural Sciences
-* STAR 511 (4 credits): Design and Data Analysis for Researchers I (talk with me before signing up with this class)
+* STAR 511 (4 credits): Design and Data Analysis for Researchers I (talk with me before signing up in this class)
 * BSPM 792 (1 credit): Seminar
-* BSPM 798 (var. 1-18 credits): Research Credits (The University requires a certain number of research credit hours be complete for your degree. These credits are variable, and easy to [change](registrar.colostate.edu › Variable-Credit-Courses-How-to-Adjust) when signing up. These research credits are useful to use when filling up units to be considered a full-time student, 9 credit hours.)
+* BSPM 798 (var. 1-18 credits): Research Credits (The University requires a certain number of research credit hours be complete for your degree. These credits are variable, and easy to change when signing up, search through the registrar's office. These research credits are useful to use when filling up units to be considered a full-time student, 9 credit hours.)
 * Course catalog: https://catalog.colostate.edu/general-catalog/
 * Class schedule: https://bannerxe.is.colostate.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search&mepCode=CSU
 
