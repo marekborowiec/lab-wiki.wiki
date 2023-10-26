@@ -12,7 +12,7 @@ There are many professional opportunities for systematists and other comparative
 * [Standalone meetings of the Society of Systematic Biologists](https://www.systbio.org/meetings.html). Irregular. Hard-core phylogenetics and computational biology. Usually includes a workshop.
 
 ### Learn data analysis skills at workshops
-* [The Ant Course](https://www.calacademy.org/scientists/ant-course). Happening in 2023 in Papua New Guinea. Future uncertain.
+* [The Ant Course](https://www.calacademy.org/scientists/ant-course). Last meeting in 2023 in Papua New Guinea. Future uncertain.
 * [RevBayes workshops](https://revbayes.github.io/workshops/). Focus on specific R-like software but they give a good overview of phylogenetic comparative methods.
 * [Molecular Evolution Workshop](https://molevolworkshop.github.io/about/). Intensive crash course in phylogenetic and population genetic inference.
 * CSU Graduate School offers numerous [opportunities for professional development](https://graduateschool.colostate.edu/professional-development/) for students, staff, and faculty. As well as a [Data Analysis Certificate](https://graduateschool.colostate.edu/programs/data-analysis-certificate/).
