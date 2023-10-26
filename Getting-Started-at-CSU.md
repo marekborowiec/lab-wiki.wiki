@@ -26,7 +26,8 @@ Some classes you may consider taking your first semester:
 * BSPM 500 (2 credits): Foundations of Bioagricultural Sciences
 * STAR 511 (4 credits): Design and Data Analysis for Researchers I (talk with me before signing up with this class)
 * BSPM 792 (1 credit): Seminar
-* BSPM 798 (var. 1-18 credits): Research Credits (The University requires a certain number of research credit hours be complete for your degree. These credits are variable, and easy to [change](https://registrar.colostate.edu/wp-content/uploads/sites/23/2020/05/Variable-Credit-Courses-How-to-Adjust.pdf) when signing up. These research credits are useful to use when filling up units to be considered a full-time student, 9 credit hours.)
+* BSPM 798 (var. 1-18 credits): Research Credits (The University requires a certain number of research credit hours be complete for your degree. These credits are variable, and easy to change (registrar.colostate.edu › Variable-Credit-Courses-How-to-Adjust
+) when signing up. These research credits are useful to use when filling up units to be considered a full-time student, 9 credit hours.)
 * Course catalog: https://catalog.colostate.edu/general-catalog/
 * Class schedule: https://bannerxe.is.colostate.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search&mepCode=CSU
 
