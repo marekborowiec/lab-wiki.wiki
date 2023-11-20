@@ -1,7 +1,7 @@
 ### How does funding work for my position?
 If you are a graduate student, during the academic year you can be either a Research Assistant (RA) or a Teaching Assistant (TA). This can change from semester to semester depending on availability of funding.
 
-If you are being supported as a RA, it means that I have secured funding to pay for help in research and various other work in the lab. I expect that you will put in at most 20 hours a week in that capacity. That means you have lots of time to work on project! Use it wisely.
+If you are being supported as a RA, it means that I have secured funding to pay for help in research and various other work in the lab. I expect that you will put in at most 20 hours a week in that capacity. That means you have lots of time to work on your thesis or dissertation project! Use it wisely.
 
 If you are a TA, this means you are working for the University to help with classes. I will not require you to put in the work in the lab, although I may reach out to see if you can volunteer for various outreach events for the museum. Your work as a TA should not exceed 20 hours a week. That means you have lots of time to work on project! Use it wisely.
 
