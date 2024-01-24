@@ -25,7 +25,13 @@ The courses you will potentially be taking during your graduate career can be ta
 Some classes you may consider taking your first semester:
 * BSPM 500 (2 credits): Foundations of Bioagricultural Sciences
 * STAR 511 (4 credits): Design and Data Analysis for Researchers I (talk with me before signing up in this class)
+* STAR 512 (4 credits): Design and Data Analysis for Researchers II
+* STAR 513 (2 credits): Regression Models for Researchers
+* STAR 534 (2 credits): Machine Learning for Researchers
 * BSPM 792 (1 credit): Seminar
+* DSCI 510 (1 credit): Linux as a Computational Platform
+* DSCI 511 (2 credits): Genomics Data Analysis in Python
+* ESS 575 (4 credits): Models for Ecological Data
 * BSPM 798 (var. 1-18 credits): Research Credits (The University requires a certain number of research credit hours be completed for your degree. These credits are variable, and easy to change when signing up, search through the registrar's office to learn how. These research credits are useful to use when filling up units to be considered a full-time student, 9 credit hours.)
 * Course catalog: https://catalog.colostate.edu/general-catalog/
 * Class schedule: https://bannerxe.is.colostate.edu/StudentRegistrationSsb/ssb/term/termSelection?mode=search&mepCode=CSU
