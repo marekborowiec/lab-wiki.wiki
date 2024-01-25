@@ -22,6 +22,7 @@ Self-explanatory! Competitive, US citizens only.
 * American Association of University Women offers generous funding for [late dissertation work and a year of independent research for **postdoctoral and pre-tenure** women scholars](https://www.aauw.org/resources/programs/fellowships-grants/current-opportunities/american/). US citizens or permanent residents only... 
 * American Museum of Natural History funds [several awards](https://www.amnh.org/research/richard-gilder-graduate-school/academics-and-research/fellowship-and-grant-opportunities/research-grants-and-graduate-student-exchange-fellowships) for travel and field work.
 * Museum of Comparative Zoology (now known as Harvard Museum of Natural History) offers [Ernst Mayr Travel](https://mcz.harvard.edu/ernst-mayr-travel-grants) Grant to support field and museum work for systematic research.
+* The Natural History Museum of Los Angeles County offers a [Student Collections Study Award](https://nhm.org/student-collections-study-award). This award is geared toward students to utilize the collection in numerous ways.
 * [Harvard Travellers Club Grant](https://www.travellersfund.org/home) supports research involving travel and is **open to anyone**.
 * Smithsonian Tropical Research Institute offers [short-term fellowships](https://stri.si.edu/academic-programs) for field work in the tropics.
 * The Explorers Club has [grants for field work](https://www.explorers.org/grants/).
