@@ -9,7 +9,7 @@ Self-explanatory! Competitive, US citizens only.
 
 
 ### Funding from CSU Department of Agricultural Biology
-* There are several awards available to students. Here's the [2022 document](https://github.com/marekborowiec/lab-wiki/blob/main/GradAwardsAgBio2022_1.docx) describing the opportunities. Most of them relate to IPM research but there are couple of general ones. Call for applications usually happens late in the Fall semester.
+* There are several awards available to students. Here's the [2022 document](https://github.com/marekborowiec/lab-wiki/blob/main/GradAwardsAgBio2022_1.docx) describing the opportunities. Most of them relate to IPM research but there are couple of general ones. Call for applications usually happens late in the Fall semester or early Spring.
 
 ### Professional societies
 * Entomological Society of America offers [many grants and awards](https://www.entsoc.org/awards) to researchers at **various career stages, from students to faculty**. Find the Award Type button and filter by type. Some of the relevant ones are the [Comstock Graduate Student Award](https://www.entsoc.org/awards/student/comstock) and [Monsanto Student Travel Award](https://www.entsoc.org/awards/monsanto-student-travel-award).
