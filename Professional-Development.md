@@ -1,4 +1,4 @@
-There are many professional opportunities for systematists and other comparative biologists out there. Some of them are summarized below.
+There are many professional opportunities for systematists and other comparative biologists out there. Some of them are summarized below. CSU has [many development opportunities](https://graduateschool.colostate.edu/professional-development/road-map/) for graduate students, including financial planning, well-being, and others.
 
 ### Keep up using listservs
 * [Evoldir](https://evol.mcmaster.ca/evoldir.html) is a listserv for the broadly defined fields of ecology and evolution. Individuals and organizations post job opportunities (most often postdoc and faculty positions, but also grad school opportunities) and announce professional opportunities like workshops there.
