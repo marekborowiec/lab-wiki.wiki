@@ -15,6 +15,7 @@ There are many professional opportunities for systematists and other comparative
 * [The Ant Course](https://www.calacademy.org/scientists/ant-course). Last meeting in 2023 in Papua New Guinea. Future uncertain.
 * [RevBayes workshops](https://revbayes.github.io/workshops/). Focus on specific R-like software but they give a good overview of phylogenetic comparative methods.
 * [Molecular Evolution Workshop](https://molevolworkshop.github.io/about/). Intensive crash course in phylogenetic and population genetic inference.
+* [Entomological Collections Management Workshop](https://ecnweb.net/workshop/). Annual, three-day workshop focusing on every aspect of collection curation. Offered on-line at highly discounted price or in person with travel stipends available.
 * CSU Graduate School offers numerous [opportunities for professional development](https://graduateschool.colostate.edu/professional-development/) for students, staff, and faculty. As well as a [Data Analysis Certificate](https://graduateschool.colostate.edu/programs/data-analysis-certificate/).
 
 ### Improve your teaching
