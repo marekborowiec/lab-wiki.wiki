@@ -2,11 +2,11 @@ This is a Wiki page with resources for the Borowiec lab members at Colorado Stat
 
 If you are interested in joining the lab, please [email me](mailto:marek.borowiec@colostate.edu). When you do, make sure to include: 
 
-*** 1-2 page write up of a proposed projects in systematics, bioinformatics, machine learning, or combining those.**
+* 1-2 page write up of a proposed projects in systematics, bioinformatics, machine learning, or combining those.
 
-*** CV/Resume highlighting relevant experience**
+* CV/Resume highlighting relevant experience
 
-*** Two letters of recommendation**
+* Two letters of recommendation
 
 The financial situation in the lab is in flux and I want to keep the door open to exceptional candidates who may be eligible for the competitive Teaching Assistantship packages in our department. These usually go to folks who already have good ideas on what they would like to research, some previous research experience and, ideally, publication(s).
 
