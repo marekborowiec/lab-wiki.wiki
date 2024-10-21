@@ -6,7 +6,7 @@ If you are interested in joining the lab, please [email me](mailto:marek.borowie
 
 * CV/Resume highlighting relevant experience
 
-* Two letters of recommendation
+* Two references to contact
 
 Financial support in the lab is always in flux and I want to keep the door open to exceptional candidates who may be eligible for competitive Teaching Assistantship packages available in our department. These usually go to folks who already have good ideas on what they would like to research, some previous research experience and, ideally, publication(s).
 
