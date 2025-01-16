@@ -1,3 +1,10 @@
+# My mentoring values and approach
+I find mentorship to be one of the most rewarding aspects of my work. Early on in my academic career I was supported by senior members of our scientific community. These positive interactions launched my academic career and, frankly, changed my life. I recognize that mentoring junior academics can be transformative, and my mentorship philosophy is motivated by this. I value curiosity, openness, and trust, and these values shape the style of my mentorship.
+My approach to mentoring varies depending on my relationship with the mentee, but as a graduate student or postdoc you should expect to meet with me weekly. This entails a combination of individual and group meetings. Because we can all learn from each other, I often invite undergraduate researchers working on research projects in the Museum or in the lab and interested in pursuing graduate school to join our bi-weekly lab meetings.
+To create a good team, I foster a supportive environment, help mentees with individual learning, create opportunities for team-building and creating community, and establish clear expectations. Continue reading below for things you can expect of me and things I will expect of you as a formal mentee.
+
+## Expectations
+
 I believe that working together well means having clear expectations. I compiled this list as a start and would like it to be a live document, developed in the spirit of a [community agreement](https://teaching.washington.edu/topics/inclusive-teaching/inclusive-teaching-strategies/creating-inclusive-classrooms/developing-community-agreements/). Please let me know if you would like to see anything else included here.
 
 In addition to the expectations below, you may wish to check out this [mentee self-assessment form](https://github.com/marekborowiec/lab-wiki/blob/main/Self-assessment.pdf) that establishes basics of successful mentor-mentee relationship. It was developed at the University of Michigan.
