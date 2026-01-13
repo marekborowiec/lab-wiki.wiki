@@ -13,3 +13,5 @@ Agricultural Biology department and campus delivery code is 1177. Do 1177H to in
 [Surplus requests (NetID login required)](https://shibidp.colostate.edu/idp/profile/SAML2/Redirect/SSO?execution=e1s1)
 
 [FastPrint CSU printing services (for posters etc.)](https://fastprint.colostate.edu/)
+
+[Workday training videos (for approving time, etc.)](https://workday.csusystem.edu/training-schedule/videos/)
