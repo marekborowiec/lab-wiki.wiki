@@ -17,3 +17,5 @@ Agricultural Biology department and campus delivery code is 1177. Do 1177H to in
 [Workday training videos (for approving time, etc.)](https://workday.csusystem.edu/training-schedule/videos/)
 
 [Echo360 tutorials for teaching](https://wsprod.colostate.edu/cwis24/echo/echohelp/), [scheduling Echo360 recordings](https://wsprod.colostate.edu/cwis24/echo/echohelp/Scheduling)
+
+[Gradescope tutorials](https://tilt.colostate.edu/testing/gradescope/)
