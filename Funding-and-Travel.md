@@ -5,7 +5,7 @@ If you are being supported as a RA, it means that I have secured funding to pay 
 
 If you are a TA, this means you are working for the University to help with classes. I will not require you to put in the work in the lab, although I may reach out to see if you can volunteer for various outreach events for the museum. Your work as a TA should not exceed 20 hours a week. That means you have lots of time to work on your thesis or dissertation project! Use it wisely.
 
-Pay for RA/TA may vary slightly and may change each year. As of this writing (November 2022), TAships pay $2,330 a month.
+Pay for RA/TA may vary slightly and may change each year. As of this writing (January 2026), TAships pay $2,447 a month.
 
 Support during the summer is generally RA and funds may not always be available. Ask me in advance and I will see what we can do.
 
