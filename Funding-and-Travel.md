@@ -18,4 +18,4 @@ Once we agree that you will travel and we know how it will be paid for, you shou
 
 By default trips will happen and you will get reimbursed afterwards, this process can sometimes take months. This is a big barrier to students and in many cases Ag Bio main office folks can work on an advance payment to cover most of the big ticket items (airfare, hotel, etc.). The sooner you communicate about the need to do this, the better.
 
-I expect you to plan your travel well in advance, securing good deals on conference registration, airfare, and hotels. Neither I nor Kierra are responsible for booking your travel, please contact Karen. It is also nice to see when you are excited and proactive about your professional development opportunities.
+I expect you to plan your travel well in advance, securing good deals on conference registration, airfare, and hotels. You are the only person responsible for booking your travel. It is also nice to see when you are excited and proactive about your professional development opportunities.
