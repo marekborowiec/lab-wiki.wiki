@@ -22,6 +22,9 @@ Administrative staff are real heroes that make this place work. Hopefully this i
 
 ### Coursework
 The courses you will potentially be taking during your graduate career can be tailored to what sort of experiences and expertise you want to develop while you are here. Thus, this can be an ongoing conversation. Some classes in the catalogs linked below say they are offered in Spring/Fall, but as professors take sabbatical, this is likely to change. In the course of five years, two for master's, there shouldn't be much of an issue getting what courses you need to graduate.
+The minimum requirement of credits for students to take and still qualify for health insurance and benefits is 5 units.
+To be considered a full-time student a minimum of 9 credits is required.
+Graduate students must be enrolled in at least 1 credit when an assistantship is in effect.
 Some classes you may consider taking your first couple of semesters:
 * GRAD 580 (1 credit): Onboarding and Beyond
 * BSPM 500 (2 credits): Foundations of Bioagricultural Sciences
